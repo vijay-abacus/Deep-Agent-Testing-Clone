@@ -1,4 +1,4 @@
-# Deep Agent Testing Clone
+# Deep Agent Testing Clone repo
 
 A comprehensive test suite designed to validate and test the capabilities of Deep Agent, focusing on web application testing scenarios.
 
